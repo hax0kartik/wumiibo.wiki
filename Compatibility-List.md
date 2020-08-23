@@ -3,6 +3,7 @@ Welcome to the wumiibo wiki!
 Here is a list of games that have been confirmed working:-
 
 &#9745; -> Working
+&#9746; -. Not Working
 
 Blank -> Not Tested
 Titles | N3DS | O3DS | Notes
