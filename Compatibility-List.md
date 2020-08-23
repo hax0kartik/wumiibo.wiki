@@ -3,7 +3,8 @@ Welcome to the wumiibo wiki!
 Here is a list of games that have been confirmed working:-
 
 &#9745; -> Working
-&#9746; -. Not Working
+
+&#9746; -> Not Working
 
 Blank -> Not Tested
 Titles | N3DS | O3DS | Notes
@@ -20,3 +21,5 @@ Fire Emblem Fates Special Edition | &#9745; | |
 Xenoblade 3D| &#9745; ||
 Mario Party Star Rush | &#9745; ||
 WarioWare Gold |&#9745; || There could be some slight issues.
+Miitopia | &#9746; || Gets stuck in an infinite 0xD loop
+Style Savvy Fashion Forward  |  &#9746; || Gets stuck in an infinite 0xD loop
