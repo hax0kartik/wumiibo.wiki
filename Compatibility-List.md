@@ -5,8 +5,8 @@ Here is a list of games that have been confirmed working:-
 &#9745; -> Working
 
 Blank -> Not Tested
-Titles | N3DS | O3DS | 
-|:-------------|:-------:|----------:|
+Titles | N3DS | O3DS | Notes
+|:-------------|:-------:|:----------:|--------:|
 Cabinet(Amiibo Settings) | &#9745; | |
 Super Smash Bros | &#9745; | |
 Megaman Legacy Collection | &#9745; | |
@@ -18,3 +18,4 @@ Chibi-Robo | &#9745; | |
 Fire Emblem Fates Special Edition | &#9745; | |
 Xenoblade 3D| &#9745; ||
 Mario Party Star Rush | &#9745; ||
+WarioWare Gold |&#9745; || There could be some slight issues.
