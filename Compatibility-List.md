@@ -17,3 +17,4 @@ ACNL | | &#9745;|
 Chibi-Robo | &#9745; | |
 Fire Emblem Fates Special Edition | &#9745; | |
 Xenoblade 3D| &#9745; ||
+Mario Party Star Rush | &#9745; ||
