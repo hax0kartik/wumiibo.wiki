@@ -1,0 +1,17 @@
+Welcome to the wumiibo wiki!
+
+Here is a list of games that have been confirmed working:-
+
+&#9745; -> Working
+
+Blank -> Not Tested
+Titles | N3DS | O3DS | 
+|:-------------|:-------:|----------:|
+Cabinet(Amiibo Settings) | &#9745; | |
+Super Smash Bros | &#9745; | |
+Megaman Legacy Collection | &#9745; | |
+Shovel Knight | &#9745; | |
+Picross 3D Round 2 | &#9745; | |
+Bye-Bye BoxBoy | &#9745; | |
+ACNL | | &#9745;|
+Chibi-Robo | &#9745; | |
