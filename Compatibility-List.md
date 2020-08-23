@@ -15,3 +15,4 @@ Picross 3D Round 2 | &#9745; | |
 Bye-Bye BoxBoy | &#9745; | |
 ACNL | | &#9745;|
 Chibi-Robo | &#9745; | |
+Fire Emblem Fates Special Edition | &#9745; | |
