@@ -24,3 +24,4 @@ WarioWare Gold |&#9745; || There could be some slight issues.
 Miitopia | &#9746; || Gets stuck in an infinite 0xD loop
 Style Savvy Fashion Forward  |  &#9746; || Gets stuck in an infinite 0xD loop
 Metroid Samus Returns | &#9745; ||
+Hyrule Warrior Legends | | &#9745; |
