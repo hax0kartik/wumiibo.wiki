@@ -21,7 +21,7 @@ Fire Emblem Fates Special Edition | &#9745; |&#9745; |
 Xenoblade 3D| &#9745; |&#9745;|
 Mario Party Star Rush | &#9745; |&#9745;|
 WarioWare Gold |&#9745; || There could be some slight issues.
-Miitopia | &#9746; |&#9745;| 
+Miitopia | &#9745; |&#9745;| 
 Style Savvy Fashion Forward  |&#9745;|| 
 Metroid Samus Returns | &#9745; |&#9745;|
 Hyrule Warrior Legends | &#9745;| &#9745; |
