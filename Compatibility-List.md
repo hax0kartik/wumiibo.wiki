@@ -32,5 +32,5 @@ Team Kirby Clash Deluxe | | &#9745; |
 Poochy & Yoshi's wooly world | | &#9745; |
 Luigi's Mansion | |  &#9745; |
 Mario & Luigi superstar saga | | &#9745; |
-Mario party 100 mini games | |  &#9745; | Game reportedly lags second scan onwards
+Mario party 100 mini games | |  &#9745; | Game reportedly lags second scan onwards. Force stop the emulation and then reselect.
 Kirby's Epic Yarn | | &#9745; |
