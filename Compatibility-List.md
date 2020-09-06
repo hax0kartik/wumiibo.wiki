@@ -37,7 +37,7 @@ Mario Party: The Top 100||&#9745;|Game reportedly lags second scan onwards. Forc
 Mario & Sonic at the Rio 2016 Olympic Games
 Mario Sports Superstars
 Mega Man Legacy Collection|&#9745;|&#9745;|
-Metroid Prime: Blast Ball
+Metroid Prime: Blast Ball|&#9745;||
 Metroid Prime: Federation Force
 Metroid: Samus Returns|&#9745;|&#9745;|
 Miitopia|&#9745;|&#9745;|
