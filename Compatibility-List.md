@@ -24,7 +24,7 @@ Fire Emblem Fates|&#9745;|&#9745;|
 Fire Emblem Warriors|&#9745;|
 Hey! Pikmin|&#9745;|&#9745;|
 Hyrule Warriors Legends|&#9745;|&#9745;|
-Kirby Battle Royale
+Kirby Battle Royale|&#9745;||
 Kirby: Planet Robobot|&#9746;|&#9746;|
 Kirby's Blowout Blast
 Kirby's Extra Epic Yarn|&#9745;|&#9745;|
