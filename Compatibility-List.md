@@ -53,6 +53,6 @@ Style Savvy: Styling Star
 Super Smash Bros. for Nintendo 3DS|&#9745;|&#9745;|
 Team Kirby Clash Deluxe||&#9745;|
 Teddy Together
-WarioWare Gold |&#9745;||There could be some slight issues.
+WarioWare Gold |&#9745;||
 Word Puzzles by POWGI |&#9745;||
 Xenoblade Chronicles 3D|&#9745;||
