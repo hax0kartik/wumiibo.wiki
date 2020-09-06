@@ -10,27 +10,49 @@ Blank -> Not Tested
 Titles | N3DS | O3DS | Notes
 |:-------------|:-------:|:----------:|--------:|
 Cabinet(Amiibo Settings) | &#9745; | |
-Super Smash Bros | &#9745; |&#9745; |
-Megaman Legacy Collection | &#9745; | |
-Shovel Knight | &#9745; | |
-Picross 3D Round 2 | &#9745; | |
-Bye-Bye BoxBoy | &#9745; | |
-ACNL |&#9745; | &#9745;|
-Chibi-Robo | &#9745; | &#9745;|
-Fire Emblem Fates Special Edition | &#9745; |&#9745; |
-Xenoblade 3D| &#9745; ||
-Mario Party Star Rush | &#9745; |&#9745;|
-WarioWare Gold |&#9745; || There could be some slight issues.
-Miitopia | &#9745; |&#9745;| 
-Style Savvy Fashion Forward  |&#9745;|| 
-Metroid Samus Returns | &#9745; |&#9745;|
-Hyrule Warrior Legends | &#9745;| &#9745; |
-Detective pikachu| &#9745; | &#9745; |
-Captain toad treasure tracker | | &#9745;|
-Mario & Luigi Bowser's inside history | |&#9745; |
-Team Kirby Clash Deluxe | | &#9745; |
-Poochy & Yoshi's wooly world | | &#9745; |
-Luigi's Mansion | |  &#9745; |
-Mario & Luigi superstar saga | | &#9745; |
-Mario party 100 mini games | |  &#9745; | Game reportedly lags second scan onwards. Force stop the emulation and then reselect.
-Kirby's Epic Yarn | | &#9745; |
+Ace Combat Assault Horizon Legacy + | ||
+Animal Crossing: Happy Home Designer|&#9745;|&#9745;|
+Animal Crossing: New Leaf|&#9745;|&#9745;|
+Azure Striker Gunvolt 2|&#9745;|&#9745;|
+BYE-BYE BOXBOY!|&#9745;|&#9745;|
+Captain Toad: Treasure Tracker|&#9745;|&#9745;|
+Chibi-Robo! Zip Lash|&#9745;|&#9745;|
+Code Name: S.T.E.A.M.
+Detective Pikachu|&#9745;|&#9745;|
+Fire Emblem Echoes: Shadows of Valentia|&#9745;|&#9745;|
+Fire Emblem Fates|&#9745;|&#9745;|
+Fire Emblem Warriors|&#9745;|
+Hey! Pikmin|&#9745;|&#9745;|
+Hyrule Warriors Legends|&#9745;|&#9745;|
+Kirby Battle Royale
+Kirby: Planet Robobot|&#9746;|&#9746;|
+Kirby's Blowout Blast
+Kirby's Extra Epic Yarn|&#9745;|&#9745;|
+Luigi's Mansion|&#9745;|&#9745;|
+Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey|&#9745;|&#9745;|
+Mario & Luigi: Paper Jam|&#9746;|&#9746;|
+Mario & Luigi: Superstar Saga + Bowser's Minions|&#9746;|&#9746;| amiibo stamps work but amiibos in minion quest do not function
+Mario Party: Star Rush|&#9745;|&#9745;|
+Mario Party: The Top 100||&#9745;|Game reportedly lags second scan onwards. Force stop the emulation and then reselect.
+Mario & Sonic at the Rio 2016 Olympic Games
+Mario Sports Superstars
+Mega Man Legacy Collection|&#9745;|&#9745;|
+Metroid Prime: Blast Ball
+Metroid Prime: Federation Force
+Metroid: Samus Returns|&#9745;|&#9745;|
+Miitopia|&#9745;|&#9745;|
+Mini Mario & Friends amiibo Challenge
+Monster Hunter Stories
+niconico app Japan
+One Piece: Super Grand Battle! X Japan
+Picross 3D Round 2|&#9745;||
+Poochy & Yoshi's Woolly World|&#9746;|&#9746;|
+Shovel Knight|&#9745;||
+Style Savvy: Fashion Forward|&#9745;||
+Style Savvy: Styling Star
+Super Smash Bros. for Nintendo 3DS|&#9745;|&#9745;|
+Team Kirby Clash Deluxe||&#9745;|
+Teddy Together
+WarioWare Gold |&#9745;||There could be some slight issues.
+Word Puzzles by POWGI
+Xenoblade Chronicles 3D|&#9745;||
