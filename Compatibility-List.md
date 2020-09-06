@@ -41,7 +41,7 @@ Metroid Prime: Blast Ball|&#9745;||
 Metroid Prime: Federation Force
 Metroid: Samus Returns|&#9745;|&#9745;|
 Miitopia|&#9745;|&#9745;|
-Mini Mario & Friends amiibo Challenge
+Mini Mario & Friends Amiibo Challenge||&#9745;|
 Monster Hunter Stories
 niconico app Japan
 One Piece: Super Grand Battle! X Japan
