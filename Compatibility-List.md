@@ -26,7 +26,7 @@ Hey! Pikmin|&#9745;|&#9745;|
 Hyrule Warriors Legends|&#9745;|&#9745;|
 Kirby Battle Royale|&#9745;|&#9745;|
 Kirby: Planet Robobot|&#9745;|&#9745;|
-Kirby's Blowout Blast|||
+Kirby's Blowout Blast|&#9745;||
 Kirby's Extra Epic Yarn|&#9745;|&#9745;|
 Luigi's Mansion|&#9745;|&#9745;|
 Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey|&#9745;|&#9745;|
