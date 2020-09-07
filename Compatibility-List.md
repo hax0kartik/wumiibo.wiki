@@ -1,4 +1,4 @@
-Welcome to the wumiibo wiki! This page is maintained by Graymar, many thanks to him!
+Welcome to the wumiibo wiki!
 
 Here is a list of games that have been confirmed working:-
 
@@ -9,15 +9,15 @@ Here is a list of games that have been confirmed working:-
 Blank -> Not Tested
 Titles | N3DS | O3DS | Notes
 |:-------------|:-------:|:----------:|--------:|
-Cabinet(Amiibo Settings) | &#9745; | &#9745; |
-Ace Combat Assault Horizon Legacy + | ||
+Cabinet(Amiibo Settings) | &#9745; | |
+Ace Combat Assault Horizon Legacy + | |&#9745;|
 Animal Crossing: Happy Home Designer|&#9745;|&#9745;|
 Animal Crossing: New Leaf|&#9745;|&#9745;|
 Azure Striker Gunvolt 2|&#9745;|&#9745;|
 BYE-BYE BOXBOY!|&#9745;|&#9745;|
 Captain Toad: Treasure Tracker|&#9745;|&#9745;|
 Chibi-Robo! Zip Lash|&#9745;|&#9745;|
-Code Name: S.T.E.A.M.|||
+Code Name: S.T.E.A.M.||&#9745;|
 Detective Pikachu|&#9745;|&#9745;|
 Fire Emblem Echoes: Shadows of Valentia|&#9745;|&#9745;|
 Fire Emblem Fates|&#9745;|&#9745;|
@@ -26,7 +26,7 @@ Hey! Pikmin|&#9745;|&#9745;|
 Hyrule Warriors Legends|&#9745;|&#9745;|
 Kirby Battle Royale|&#9745;|&#9745;|
 Kirby: Planet Robobot|&#9745;|&#9745;|
-Kirby's Blowout Blast|&#9745;||
+Kirby's Blowout Blast|&#9745;|&#9745;|
 Kirby's Extra Epic Yarn|&#9745;|&#9745;|
 Luigi's Mansion|&#9745;|&#9745;|
 Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey|&#9745;|&#9745;|
@@ -41,7 +41,7 @@ Metroid Prime: Blast Ball|&#9745;|&#9745;|works with nightly
 Metroid Prime: Federation Force|||
 Metroid: Samus Returns|&#9745;|&#9745;|
 Miitopia|&#9745;|&#9745;|
-Mini Mario & Friends amiibo Challenge|&#9745;|&#9745;|
+Mini Mario & Friends amiibo Challenge|&#9745;|&#9746;|
 Monster Hunter Stories|||
 niconico app Japan|||
 One Piece: Super Grand Battle! X Japan
@@ -54,5 +54,5 @@ Super Smash Bros. for Nintendo 3DS|&#9745;|&#9745;|
 Team Kirby Clash Deluxe||&#9745;|
 Teddy Together|||
 WarioWare Gold |&#9745;|&#9745;|
-Word Puzzles by POWGI |&#9745;|&#9745;|
+Word Puzzles by POWGI |&#9745;||
 Xenoblade Chronicles 3D|&#9745;||
