@@ -25,7 +25,7 @@ Fire Emblem Warriors|&#10004;|
 Hey! Pikmin|&#10004;|&#10004;|
 Hyrule Warriors Legends|&#10004;|&#10004;|
 Kirby Battle Royale|&#10004;|&#10004;|
-Kirby: Planet Robobot|&#10004;|&#10004;|
+Kirby: Planet Robobot|&#10060;|&#10060;|
 Kirby's Blowout Blast|&#10004;|&#10004;|
 Kirby's Extra Epic Yarn|&#10004;|&#10004;|
 Luigi's Mansion|&#10004;|&#10004;|
@@ -35,13 +35,13 @@ Mario & Luigi: Superstar Saga + Bowser's Minions|&#10060;|&#10060;| amiibo stamp
 Mario Party: Star Rush|&#10004;|&#10004;|
 Mario Party: The Top 100||&#10004;|Game reportedly lags second scan onwards. Force stop the emulation and then reselect.
 Mario & Sonic at the Rio 2016 Olympic Games|&#10004;|&#10004;|
-Mario Sports Superstars|||
+Mario Sports Superstars|&#10004;|&#10004;|
 Mega Man Legacy Collection|&#10004;|&#10004;|
 Metroid Prime: Blast Ball|&#10004;|&#10004;|works with nightly
 Metroid Prime: Federation Force|||
 Metroid: Samus Returns|&#10004;|&#10004;|
 Miitopia|&#10004;|&#10004;|
-Mini Mario & Friends amiibo Challenge|&#10004;|&#10060;|
+Mini Mario & Friends amiibo Challenge|&#10004;||
 Monster Hunter Stories|||
 niconico app Japan|||
 One Piece: Super Grand Battle! X Japan
