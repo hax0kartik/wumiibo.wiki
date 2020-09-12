@@ -9,7 +9,7 @@ Here is a list of games that have been confirmed working:-
 Blank -> Not Tested
 Titles | N3DS | O3DS | Notes
 |:-------------|:-------:|:----------:|--------:|
-Cabinet(Amiibo Settings) | &#10004; | |
+Cabinet(Amiibo Settings) | &#10004; | | &#10004; |
 Ace Combat Assault Horizon Legacy + | |&#10004;|
 Animal Crossing: Happy Home Designer|&#10004;|&#10004;|
 Animal Crossing: New Leaf|&#10004;|&#10004;|
