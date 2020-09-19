@@ -22,7 +22,7 @@ Detective Pikachu|&#10004;|&#10004;|
 Fire Emblem Echoes: Shadows of Valentia|&#10004;|&#10004;|
 Fire Emblem Fates|&#10004;|&#10004;|
 Fire Emblem Warriors|&#10004;|
-Hey! Pikmin|&#10004;|&#10060;| it says there's an error while writing or reading data(fixed in nightlies)
+Hey! Pikmin|&#10004;|&#10004;| it says there's an error while writing or reading data(fixed in nightlies)
 Hyrule Warriors Legends|&#10004;|&#10004;|
 Kirby Battle Royale|&#10004;|&#10004;|
 Kirby: Planet Robobot|&#10060;|&#10060;|
