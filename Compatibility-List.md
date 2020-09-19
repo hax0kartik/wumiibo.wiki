@@ -38,7 +38,7 @@ Mario & Sonic at the Rio 2016 Olympic Games|&#10004;|&#10004;|
 Mario Sports Superstars|&#10004;|&#10004;|
 Mega Man Legacy Collection|&#10004;|&#10004;|
 Metroid Prime: Blast Ball|&#10004;|&#10004;|works with nightly
-Metroid Prime: Federation Force|||
+Metroid Prime: Federation Force|&#10004;|&#10004;|
 Metroid: Samus Returns|&#10004;|&#10004;|
 Miitopia|&#10004;|&#10004;|
 Mini Mario & Friends amiibo Challenge|&#10004;||
