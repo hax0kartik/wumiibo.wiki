@@ -21,7 +21,7 @@ Code Name: S.T.E.A.M.||&#10004;|
 Detective Pikachu|&#10004;|&#10004;|
 Fire Emblem Echoes: Shadows of Valentia|&#10004;|&#10004;|
 Fire Emblem Fates|&#10004;|&#10004;|
-Fire Emblem Warriors|&#10004;|when an item is received emulation needs to be stopped otherwise the game will freeze. When scanning other amiibo the game freezes unless it is on the previous screen
+Fire Emblem Warriors|&#10004;||when an item is received emulation needs to be stopped otherwise the game will freeze. When scanning other amiibo the game freezes unless it is on the previous screen
 Hey! Pikmin|&#10004;|&#10004;| it says there's an error while writing or reading data(fixed in nightlies)
 Hyrule Warriors Legends|&#10004;|&#10004;|
 Kirby Battle Royale|&#10004;|&#10004;|
