@@ -42,7 +42,7 @@ Metroid Prime: Federation Force|&#10004;|&#10004;|
 Metroid: Samus Returns|&#10004;|&#10004;|
 Miitopia|&#10004;|&#10004;|
 Mini Mario & Friends amiibo Challenge|&#10004;||
-Monster Hunter Stories|||
+Monster Hunter Stories||&#10060|
 niconico app Japan|||
 One Piece: Super Grand Battle! X Japan
 Picross 3D Round 2|&#10004;||
