@@ -6,6 +6,8 @@ Here is a list of games that have been confirmed working:-
 
 &#10060; -> Not Working
 
+&#128993; -> Works but with issues
+
 Blank -> Not Tested
 Titles | N3DS | O3DS | Notes
 |:-------------|:-------:|:----------:|--------:|
@@ -21,19 +23,19 @@ Code Name: S.T.E.A.M.||&#10004;|
 Detective Pikachu|&#10004;|&#10004;|
 Fire Emblem Echoes: Shadows of Valentia|&#10004;|&#10004;|
 Fire Emblem Fates|&#10004;|&#10004;|
-Fire Emblem Warriors|&#10004;||when an item is received emulation needs to be stopped otherwise the game will freeze. When scanning other amiibo the game freezes unless it is on the previous screen
+Fire Emblem Warriors|&#128993;||when an item is received emulation needs to be stopped otherwise the game will freeze. When scanning other amiibo the game freezes unless it is on the previous screen
 Hey! Pikmin|&#10004;|&#10004;| it says there's an error while writing or reading data(fixed in nightlies)
 Hyrule Warriors Legends|&#10004;|&#10004;|
 Kirby Battle Royale|&#10004;|&#10004;|
-Kirby: Planet Robobot|&#10060;|&#10060;|
+Kirby: Planet Robobot|&#128993;|&#128993;| Might freeze.
 Kirby's Blowout Blast|&#10004;|&#10004;|
 Kirby's Extra Epic Yarn|&#10004;|&#10004;|
 Luigi's Mansion|&#10004;|&#10004;|
 Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey|&#10004;|&#10004;|
 Mario & Luigi: Paper Jam|&#10060;|&#10060;|
 Mario & Luigi: Superstar Saga + Bowser's Minions|&#10060;|&#10060;| amiibo stamps work but amiibos in minion quest do not function
-Mario Party: Star Rush|&#10004;|&#10004;|
-Mario Party: The Top 100||&#10004;|Game reportedly lags second scan onwards. Force stop the emulation and then reselect.
+Mario Party: Star Rush|&#128993;|&#128993;| Might freeze.
+Mario Party: The Top 100||&#128993;|Game reportedly lags second scan onwards.
 Mario & Sonic at the Rio 2016 Olympic Games|&#10004;|&#10004;|
 Mario Sports Superstars|&#10004;|&#10004;|
 Mega Man Legacy Collection|&#10004;|&#10004;|
@@ -42,11 +44,11 @@ Metroid Prime: Federation Force|&#10004;|&#10004;|
 Metroid: Samus Returns|&#10004;|&#10004;|
 Miitopia|&#10004;|&#10004;|
 Mini Mario & Friends amiibo Challenge|&#10004;||
-Monster Hunter Stories||&#10004;|Sometimes the app keeps emulating the amiibo even when stoping the emulation
+Monster Hunter Stories||&#128993;|Sometimes the app keeps emulating the amiibo even when stoping the emulation
 niconico app Japan|||
 One Piece: Super Grand Battle! X Japan
 Picross 3D Round 2|&#10004;||
-Poochy & Yoshi's Woolly World|&#10060;|&#10004;|crashes on new3ds
+Poochy & Yoshi's Woolly World|&#128993;|&#10004;|crashes on new3ds, if you try to scan again
 Shovel Knight|&#10004;||
 Style Savvy: Fashion Forward|&#10004;||
 Style Savvy: Styling Star|||
