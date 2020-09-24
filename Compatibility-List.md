@@ -24,7 +24,7 @@ Detective Pikachu|&#10004;|&#10004;|
 Fire Emblem Echoes: Shadows of Valentia|&#10004;|&#10004;|
 Fire Emblem Fates|&#10004;|&#10004;|
 Fire Emblem Warriors|&#128993;||when an item is received emulation needs to be stopped otherwise the game will freeze. When scanning other amiibo the game freezes unless it is on the previous screen
-Hey! Pikmin|&#10004;|&#10004;| it says there's an error while writing or reading data(fixed in nightlies)
+Hey! Pikmin|&#10004;|&#10004;|
 Hyrule Warriors Legends|&#10004;|&#10004;|
 Kirby Battle Royale|&#10004;|&#10004;|
 Kirby: Planet Robobot|&#128993;|&#128993;| Might freeze.
@@ -39,7 +39,7 @@ Mario Party: The Top 100||&#128993;|Game reportedly lags second scan onwards.
 Mario & Sonic at the Rio 2016 Olympic Games|&#10004;|&#10004;|
 Mario Sports Superstars|&#10004;|&#10004;|
 Mega Man Legacy Collection|&#10004;|&#10004;|
-Metroid Prime: Blast Ball|&#10004;|&#10004;|works with nightly
+Metroid Prime: Blast Ball|&#10004;|&#10004;|
 Metroid Prime: Federation Force|&#10004;|&#10004;|
 Metroid: Samus Returns|&#10004;|&#10004;|
 Miitopia|&#10004;|&#10004;|
@@ -48,7 +48,7 @@ Monster Hunter Stories||&#128993;|Sometimes the app keeps emulating the amiibo e
 niconico app Japan|||
 One Piece: Super Grand Battle! X Japan |&#10004;||
 Picross 3D Round 2|&#10004;||
-Poochy & Yoshi's Woolly World|&#128993;|&#10004;|crashes on new3ds, if you try to scan again
+Poochy & Yoshi's Woolly World|&#128993;|&#10004;|The game will crash if you try to scan again.
 Shovel Knight|&#10004;||
 Style Savvy: Fashion Forward|&#10004;||
 Style Savvy: Styling Star|||
