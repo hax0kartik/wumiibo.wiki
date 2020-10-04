@@ -49,9 +49,9 @@ niconico app Japan|||
 One Piece: Super Grand Battle! X Japan |&#10004;||
 Picross 3D Round 2|&#10004;||
 Poochy & Yoshi's Woolly World|&#128993;|&#10004;|The game will crash if you try to scan again.
-Shovel Knight|&#10004;|$#10004;|
+Shovel Knight|&#10004;|&#10004;|
 Style Savvy: Fashion Forward|&#10004;||
-Style Savvy: Styling Star||$#10004;|
+Style Savvy: Styling Star||&#10004;|
 Super Smash Bros. for Nintendo 3DS|&#10004;|&#10004;|
 Team Kirby Clash Deluxe||&#10004;|
 Teddy Together||&#10004;|
