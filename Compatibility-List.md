@@ -24,7 +24,7 @@ Detective Pikachu|&#10004;|&#10004;|
 Fire Emblem Echoes: Shadows of Valentia|&#10004;|&#10004;|
 Fire Emblem Fates|&#10004;|&#10004;|
 Fire Emblem Warriors|&#128993;||when an item is received emulation needs to be stopped otherwise the game will freeze. When scanning other amiibo the game freezes unless it is on the previous screen
-Hey! Pikmin|&#10004;|&#10004;|
+Hey! Pikmin|&#10004;|&#10004;|if debugging is enabled the game won't be able to load any amiibo as workaround is recommended to disable it if enabled, also leveling up the Pikmin amiibo doesn't work
 Hyrule Warriors Legends|&#10004;|&#10004;|
 Kirby Battle Royale|&#10004;|&#10004;|
 Kirby: Planet Robobot|&#128993;|&#128993;| Might freeze.
