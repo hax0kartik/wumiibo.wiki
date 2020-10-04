@@ -54,7 +54,7 @@ Style Savvy: Fashion Forward|&#10004;||
 Style Savvy: Styling Star|||
 Super Smash Bros. for Nintendo 3DS|&#10004;|&#10004;|
 Team Kirby Clash Deluxe||&#10004;|
-Teddy Together|||
+Teddy Together||&#10004;|
 WarioWare Gold |&#10004;|&#10004;|
 Word Puzzles by POWGI|&#10004;||
 Xenoblade Chronicles 3D|&#10004;||
