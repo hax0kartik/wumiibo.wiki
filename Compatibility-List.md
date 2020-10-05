@@ -21,7 +21,7 @@ Captain Toad: Treasure Tracker|&#10004;|&#10004;|
 Chibi-Robo! Zip Lash|&#10004;|&#10004;|
 Code Name: S.T.E.A.M.||&#10004;|
 Detective Pikachu|&#10004;|&#10004;|
-Fire Emblem Echoes: Shadows of Valentia|&#10004;|&#10004;|
+Fire Emblem Echoes: Shadows of Valentia|&#10004;|&#10004;|For amiibos to work correctly they need to be registered in the amiibo settings first
 Fire Emblem Fates|&#10004;|&#10004;|
 Fire Emblem Warriors|&#128993;||when an item is received emulation needs to be stopped otherwise the game will freeze. When scanning other amiibo the game freezes unless it is on the previous screen
 Hey! Pikmin|&#10004;|&#10004;|If debugging is enabled the game won't be able to load any amiibo as a workaround is recommended to disable it if enabled, also leveling up the Pikmin amiibo doesn't work
@@ -47,7 +47,7 @@ Mini Mario & Friends amiibo Challenge|&#10004;|&#10004;|
 Monster Hunter Stories||&#128993;|Sometimes the app keeps emulating the amiibo even when stoping the emulation
 niconico app Japan|||
 One Piece: Super Grand Battle! X Japan |&#10004;||
-Picross 3D Round 2|&#10004;||
+Picross 3D Round 2|&#10004;|&#10004;|
 Poochy & Yoshi's Woolly World|&#128993;|&#10004;|The game will crash if you try to scan again.
 Shovel Knight|&#10004;|&#10004;|
 Style Savvy: Fashion Forward|&#10004;||
