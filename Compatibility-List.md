@@ -45,7 +45,7 @@ Metroid: Samus Returns|&#10004;|&#10004;|
 Miitopia|&#10004;|&#10004;|
 Mini Mario & Friends amiibo Challenge|&#10004;|&#10004;|
 Monster Hunter Stories||&#128993;|Sometimes the app keeps emulating the amiibo even when stoping the emulation
-niconico app Japan||&#10004;|
+niconico app Japan|&#10004;||
 One Piece: Super Grand Battle! X Japan |&#10004;||
 Picross 3D Round 2|&#10004;|&#10004;|
 Poochy & Yoshi's Woolly World|&#128993;|&#10004;|The game will crash if you try to scan again.
