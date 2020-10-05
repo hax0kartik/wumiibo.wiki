@@ -35,7 +35,7 @@ Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey|&#10004;|&#10004;|
 Mario & Luigi: Paper Jam|&#10060;|&#10060;|
 Mario & Luigi: Superstar Saga + Bowser's Minions|&#10060;|&#10060;| amiibo stamps work but amiibos in minion quest do not function
 Mario Party: Star Rush|&#128993;|&#128993;| Might freeze.
-Mario Party: The Top 100||&#128993;|Game reportedly lags second scan onwards.
+Mario Party: The Top 100|&#128993;|&#128993;|Game reportedly lags second scan onwards.
 Mario & Sonic at the Rio 2016 Olympic Games|&#10004;|&#10004;|
 Mario Sports Superstars|&#10004;|&#10004;|
 Mega Man Legacy Collection|&#10004;|&#10004;|
@@ -45,7 +45,7 @@ Metroid: Samus Returns|&#10004;|&#10004;|
 Miitopia|&#10004;|&#10004;|
 Mini Mario & Friends amiibo Challenge|&#10004;|&#10004;|
 Monster Hunter Stories||&#128993;|Sometimes the app keeps emulating the amiibo even when stoping the emulation
-niconico app Japan|||
+niconico app Japan||&#10004;|
 One Piece: Super Grand Battle! X Japan |&#10004;||
 Picross 3D Round 2|&#10004;|&#10004;|
 Poochy & Yoshi's Woolly World|&#128993;|&#10004;|The game will crash if you try to scan again.
