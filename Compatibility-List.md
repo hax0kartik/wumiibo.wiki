@@ -24,7 +24,7 @@ Detective Pikachu|&#10004;|&#10004;|
 Fire Emblem Echoes: Shadows of Valentia|&#10004;|&#10004;|For amiibos to work correctly they need to be registered in the amiibo settings first
 Fire Emblem Fates|&#10004;|&#10004;|
 Fire Emblem Warriors|&#128993;||when an item is received emulation needs to be stopped otherwise the game will freeze. When scanning other amiibo the game freezes unless it is on the previous screen
-Hey! Pikmin|&#10004;|&#10004;|If debugging is enabled the game won't be able to load any amiibo as a workaround is recommended to disable it if enabled, also leveling up the Pikmin amiibo doesn't work
+Hey! Pikmin|&#10004;|&#10004;|If debugging is enabled the game won't be able to load any amiibo as a workaround is recommended to disable it
 Hyrule Warriors Legends|&#10004;|&#10004;|
 Kirby Battle Royale|&#10004;|&#10004;|
 Kirby: Planet Robobot|&#128993;|&#128993;| Might freeze.
@@ -32,8 +32,8 @@ Kirby's Blowout Blast|&#10004;|&#10004;|
 Kirby's Extra Epic Yarn|&#10004;|&#10004;|
 Luigi's Mansion|&#10004;|&#10004;|
 Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey|&#10004;|&#10004;|
-Mario & Luigi: Paper Jam|&#10060;|&#10060;|
-Mario & Luigi: Superstar Saga + Bowser's Minions|&#10060;|&#10060;| amiibo stamps work but amiibos in minion quest do not function
+Mario & Luigi: Paper Jam|&#10004;|&#10004;|
+Mario & Luigi: Superstar Saga + Bowser's Minions|&#10004;|&#10004;| 
 Mario Party: Star Rush|&#128993;|&#128993;| Might freeze.
 Mario Party: The Top 100|&#128993;|&#128993;|Game reportedly lags second scan onwards.
 Mario & Sonic at the Rio 2016 Olympic Games|&#10004;|&#10004;|
@@ -50,7 +50,7 @@ One Piece: Super Grand Battle! X Japan |&#10004;||
 Picross 3D Round 2|&#10004;|&#10004;|
 Poochy & Yoshi's Woolly World|&#128993;|&#10004;|The game will crash if you try to scan again.
 Shovel Knight|&#10004;|&#10004;|
-Style Savvy: Fashion Forward|&#10004;||
+Style Savvy: Fashion Forward|&#10004;|&#10004;|
 Style Savvy: Styling Star||&#10004;|
 Super Smash Bros. for Nintendo 3DS|&#10004;|&#10004;|
 Team Kirby Clash Deluxe||&#10004;|
