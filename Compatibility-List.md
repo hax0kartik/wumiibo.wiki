@@ -34,7 +34,7 @@ Luigi's Mansion|&#10004;|&#10004;|
 Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey|&#10004;|&#10004;|
 Mario & Luigi: Paper Jam|&#10004;|&#10004;|
 Mario & Luigi: Superstar Saga + Bowser's Minions|&#10004;|&#10004;| 
-Mario Party: Star Rush|&#128993;|&#128993;| Might freeze.
+Mario Party: Star Rush|&#10004;|&#10004;|
 Mario Party: The Top 100|&#128993;|&#128993;|Game reportedly lags second scan onwards.
 Mario & Sonic at the Rio 2016 Olympic Games|&#10004;|&#10004;|
 Mario Sports Superstars|&#10004;|&#10004;|
