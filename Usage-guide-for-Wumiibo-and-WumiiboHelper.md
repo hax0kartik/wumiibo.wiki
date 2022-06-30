@@ -39,14 +39,14 @@ The next step would be to generate amiibos for your games. We'll be using the Wu
 
 ### Registering your amiibos with Amiibo Settings
 
-While this step is not necessary for all games, it is better if done. Some games will *not* work if this step is not attempted.
+While this step is not necessary for all games, it is better if done. Some games will *not* work if this step is not attempted. The following steps assume you know the titleid of the game for which you generated the amiibos. You can use 3dsdb/FBI/Whatever method to check the tid of your game. 
 
 1. From the home-menu, press on the Wrench icon on the top-left corner.
 2. Scroll Down and Select Amiibo Settings.
 3. Select Register Owner and Nickname.
 4. Now press the `START+L+Dpad Down` buttons simultaneously. This *SHOULD* bring up the wumiibo menu.
 5. Select the `Select a figure.` option.
-6. You'll see some folders with 16-digit hex numbers as the foldername. This is the TitleID of your game for which you generated amiibos. You can use 3dsdb/FBI/Whatever method to check the tid of your game. Press `A` on the folder.
+6. You'll see some folders with 16-digit hex numbers as the foldername. These are the TitleID of your games for which you generated amiibos. Press `A` on the folder whose name matches your game's titleid.
 7. You'll see your amiibo bin files. Select the amiibo which you want to register.
 8. Fill in the details which are required and Once you are done with making changes, tap Save.
 9. Repeat step 5 to 8 for the other amiibo bins which you have generated.
