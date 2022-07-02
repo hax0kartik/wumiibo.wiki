@@ -2,6 +2,8 @@ Welcome to the usage guide for Wumiibo/WumiiboHelper!
 
 This guide assumes that you have already installed WumiiboHelper using FBI.
 
+You can always find latest version of WumiiboHelper on the [releases](https://github.com/hax0kartik/wumiibo/releases/latest) page
+
 ---
 
 ### Before getting started, it is important to know some common stuff about Wumiibo:-
