@@ -53,7 +53,7 @@ Shovel Knight|&#10004;|&#10004;|
 Style Savvy: Fashion Forward|&#10004;|&#10004;|
 Style Savvy: Styling Star||&#10004;|
 Super Smash Bros. for Nintendo 3DS|&#10004;|&#10004;|
-Team Kirby Clash Deluxe|&#10004;|&#10004;|
+Team Kirby Clash Deluxe|&#128993;|&#10004;|Certain amiibo(s) may cause game to lag/crash in N3DS. However, tester unsure if cause of crash is due to wumiibo or from corrupt bin files.
 Teddy Together||&#10004;|
 WarioWare Gold |&#10004;|&#10004;|
 Word Puzzles by POWGI|&#10004;||
