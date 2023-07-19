@@ -1,6 +1,6 @@
 Welcome to the troubleshooting guide for Wumiibo!
 
-### This guide assumes you have the latest build of Luma, Wumiibo and Wumiibohelper installed.
+*This guide assumes you have the latest build of Luma, Wumiibo and Wumiibohelper installed.*
 
 You can always find the latest builds on the respective release pages.
 
