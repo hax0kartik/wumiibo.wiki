@@ -13,7 +13,7 @@ Titles | N3DS | O3DS | Notes
 |:-------------|:-------:|:----------:|--------:|
 Cabinet(Amiibo Settings) | &#10004; | &#10004; |
 Ace Combat Assault Horizon Legacy + |&#10004; |&#10004;|
-Animal Crossing: Happy Home Designer|&#10060;|&#10060;|when you use the amiibo phone it doesn't work
+Animal Crossing: Happy Home Designer|&#10060;|&#10060;|The amiibo Phone doesn't work, and the game will eventually softlock when you try to invite a couple of members to someone's house.
 Animal Crossing: New Leaf|&#10004;|&#10004;|
 Azure Striker Gunvolt 2|&#10004;|&#10004;|
 BYE-BYE BOXBOY!|&#10004;|&#10004;|
